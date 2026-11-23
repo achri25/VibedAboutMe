@@ -8,6 +8,8 @@
 - Find the Skills `<section>` (the one containing `<h2>Skills</h2>` and the `.skills` div) and the `<footer>` that follows it.
 - **Expected result:** The insertion point is the blank line between the Skills section's closing `</section>` and `<footer>`.
 
+**Note (Step 1 complete):** Confirmed in `docs/index.html` — Skills section closes at `</section>` immediately followed by a blank line, then `<footer>` (© 2026 Anders Hübschmann Christiansen). The Projects section should be inserted in that blank line, between the Skills `</section>` and `<footer>`. No other changes made yet.
+
 ## Step 2 — Add the Projects section (HTML)
 - Insert a new `<section>` at the insertion point:
 
