@@ -103,6 +103,8 @@ Test the website at 375px screen width using Chrome DevTools.
   - About Me, Interests, and Skills sections and their content are unchanged.
   - Responsive behaviour works on both desktop and mobile.
 
+**Note (Step 6 complete):** Final review performed. Projects section appears directly below Skills with both correct cards; About Me, Interests and Skills sections/content preserved. HTML tags balanced and CSS braces/semicolons valid; no JavaScript, frameworks or external libraries added. Project colours use CSS variables in `:root`. User-confirmed desktop and mobile layouts pass. Only `docs/index.html` and `PLAN.md` were modified; unrelated untracked file `AGENTS_Emoji_Backup.txt` left untouched. No problems found.
+
 ## Constraints
 - HTML and CSS only.
 - Do not remove or alter existing content without approval.
