@@ -92,6 +92,8 @@ Test the website at 375px screen width using Chrome DevTools.
   - Section padding reduces per the existing media query.
   - Text remains readable and no overflow.
 
+**Note (Step 5 complete):** User tested in Chrome DevTools at 375px width. The two project cards stack vertically, text is readable, and there is no horizontal scrolling. No website changes made for this step.
+
 ## Step 6 — Review final code changes
 - Run `git diff` to confirm only `docs/index.html` was modified.
 - **Testing checks:**
