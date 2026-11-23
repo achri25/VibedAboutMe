@@ -31,6 +31,8 @@
 
 - **Expected result:** A Projects section appears below Skills, containing two cards with the specified titles and descriptions. Existing sections remain unchanged.
 
+**Note (Step 2 complete):** Inserted the Projects `<section>` with the two project cards directly below the Skills section and above `<footer>` in `docs/index.html`. HTML uses existing 8/12-space indentation; no CSS added yet. Existing sections and content unchanged.
+
 ## Step 3 — Add project card styles (CSS)
 Use CSS variables for the project card colours instead of hard-coded colour values.
 - In the existing `<style>` block, after the `.skill` rules, add:
