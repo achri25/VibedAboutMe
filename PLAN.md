@@ -82,6 +82,8 @@ Use CSS variables for the project card colours instead of hard-coded colour valu
   - Section matches the white card design of other sections.
   - No horizontal scroll or overflow.
 
+**Note (Step 4 complete):** User manually tested in Chrome at desktop width. Projects section appears below Skills, both cards display correctly, and existing sections are preserved. No website changes made for this step.
+
 ## Step 5 — Test layout on mobile
 Test the website at 375px screen width using Chrome DevTools.
 - Resize the browser to ≤ 600px (or use device emulation).
