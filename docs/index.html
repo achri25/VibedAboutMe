@@ -75,6 +75,38 @@
             font-weight: 500;
         }
 
+        :root {
+            --project-bg: #f9fafb;
+            --project-border: #e5e7eb;
+            --project-title: #1f2937;
+            --project-text: #6b7280;
+        }
+
+        .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .project {
+            flex: 1 1 260px;
+            background-color: var(--project-bg);
+            border: 1px solid var(--project-border);
+            border-radius: 10px;
+            padding: 18px;
+        }
+
+        .project h3 {
+            font-size: 1.1rem;
+            color: var(--project-title);
+            margin-bottom: 8px;
+        }
+
+        .project p {
+            color: var(--project-text);
+            font-size: 0.95rem;
+        }
+
         ul {
             padding-left: 20px;
         }

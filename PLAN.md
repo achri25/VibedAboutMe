@@ -73,6 +73,8 @@ Use CSS variables for the project card colours instead of hard-coded colour valu
 
 - **Expected result:** Cards are styled consistently with the existing design, reusing existing colours (`#1f2937`, `#6b7280`, `#e5e7eb`) plus a neutral `#f9fafb` background. No new external resources added.
 
+**Note (Step 3 complete):** Added project card CSS after the `.skill` rules in `docs/index.html`, defining `--project-bg`, `--project-border`, `--project-title` and `--project-text` in a `:root` block and referencing them via `var()` in `.projects`, `.project`, `.project h3` and `.project p`. Existing sections and content unchanged; no JS or external libraries added.
+
 ## Step 4 — Test layout on desktop
 - Open `docs/index.html` in a browser at a desktop width (≥ 900px).
 - **Testing checks:**
